@@ -2,7 +2,7 @@
 Music production traditionally relied on expensive hardware and software, but has gradually become democratized and distributed with laptops such as GarageBand. However we still lack a standardized way to configure music projects, to download and install audio plugins (commonly VSTs). Many existing solutions are closed and copyrighted, created by companies in order to distribute their own paid plugins. Most musicians resort to using multiple pieces of software, browsing multiple websites, downloading potentially wrong formats, and having to install them using different guides and formats.
 
 ## Solution
-Audio Project Manager is a free and open-source package manager for audio projects. Using a standard configuration format, musicians and producers can define and share project metedata and audio plugins.
+Audio Project Manager is a free and open-source package manager for audio projects. Using a standard configuration format, musicians and producers can define and share project metadata and audio plugins.
 
 ## Features
 * Search for audio plugins by name, category etc
@@ -19,11 +19,15 @@ This type of solution is not a new concept, it's already commonly used in web de
 - Ruby has [gems](https://guides.rubygems.org/)
 - Php has [composer](https://getcomposer.org/)
 
+## Package ecosystem
+![Package ecosystem](https://i.ibb.co/1JvLDLT/Audio-Project-Manager-Components.png)
+
 ## Components
 There are several components to package managers:
-* Store - Hosting to store code and multiple versions
-* Registry - API list of items with their metadata, which is searchable and filterable
+* Store - Hosting to store code and multiple versions of packages
+* Registry - API list of packages with their metadata, which is searchable and filterable
 * Portal - Website which is user-friendly, simple discovery of projects and easy-to-use
 * Tool - Command line tool which is programmable, extendable and flexible
+* App - Software for computers which access and download packages
 
 Discover more about each component in the other wiki pages.
