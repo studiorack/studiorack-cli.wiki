@@ -24,7 +24,7 @@ This type of solution is not a new concept, it's already commonly used in web de
 
 ## Components
 There are several components to package managers:
-* [Store](https://github.com/kmturley/audio-project-manager/wiki/1)-Store) - Hosting to store code and multiple versions of packages
+* [Store](https://github.com/kmturley/audio-project-manager/wiki/1.-Store) - Hosting to store code and multiple versions of packages
 * [Registry](https://github.com/kmturley/audio-project-manager/wiki/2)-Registry) - API list of packages with their metadata, which is searchable and filterable
 * [Portal](https://github.com/kmturley/audio-project-manager/wiki/3)-Portal) - Website which is user-friendly, simple discovery of projects and easy-to-use
 * [Tool](https://github.com/kmturley/audio-project-manager/wiki/4)-Tool) - Command line tool which is programmable, extendable and flexible
