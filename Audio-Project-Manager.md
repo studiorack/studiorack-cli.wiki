@@ -20,3 +20,12 @@ This type of solution is not a new concept, it's already commonly used in web de
 - Java has [maven](https://maven.apache.org/)
 - Ruby has [gems](https://guides.rubygems.org/)
 - Php has [composer](https://getcomposer.org/)
+
+## Components
+There are several components to package managers:
+* Store - Hosting to store code and multiple versions
+* Registry - API list of items with their metadata, which is searchable and filterable
+* Portal - Website which is user-friendly, simple discovery of projects and easy-to-use
+* Tool - Command line tool which is programmable, extendable and flexible
+
+Discover more about each component in the other wiki pages.
