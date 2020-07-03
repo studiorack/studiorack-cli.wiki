@@ -29,5 +29,6 @@ There are several components to package managers:
 * [Portal](https://github.com/kmturley/audio-project-manager/wiki/3.-Portal) - Website which is user-friendly, simple discovery of projects and easy-to-use
 * [Tool](https://github.com/kmturley/audio-project-manager/wiki/4.-Tool) - Command line tool which is programmable, extendable and flexible
 * [App](https://github.com/kmturley/audio-project-manager/wiki/5.-App) - Software for computers which access and download packages
+* [Project](https://github.com/kmturley/audio-project-manager/wiki/6.-Project) - Project configuration file which details all dependencies.
 
 Discover more about each component in the other wiki pages.
