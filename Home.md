@@ -20,7 +20,7 @@ This type of solution is not a new concept, it's already commonly used in web de
 - Php has [composer](https://getcomposer.org/)
 
 ## Package ecosystem
-![Package ecosystem](https://i.ibb.co/sjj5Zns/Audio-Project-Manager-Components-2.png)
+![Package ecosystem](https://i.ibb.co/JzgW9gY/Audio-Project-Manager-Components-3.png)
 
 ## Components
 There are several components to package managers:
